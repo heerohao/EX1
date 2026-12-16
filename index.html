@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter | Basic</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="heading">
+      <div>
+        <p class="eyebrow">VIBE CODING • BASIC EDITION</p>
+        <h1>SPACE SHOOTER</h1>
+      </div>
+      <span class="badge">ARCADE / 01</span>
+    </header>
+    <section class="game-panel" aria-label="Space Shooter game">
+      <div class="game-topline"><span>MISSION: DEFEND THE GALAXY</span><span id="status">READY</span></div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="960" height="540" aria-label="Space shooter playfield"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <div class="overlay-icon" aria-hidden="true">✦</div>
+            <h2 id="overlayTitle">READY, PILOT?</h2>
+            <p id="overlayText">Dodge the incoming fleet and blast enemy ships as they descend.</p>
+            <button id="startButton" type="button">START GAME <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="game-footer">
+        <div class="control"><kbd>←</kbd><kbd>→</kbd><span>or</span><kbd>A</kbd><kbd>D</kbd><span>MOVE</span></div>
+        <div class="control"><kbd class="space-key">SPACE</kbd><span>FIRE</span></div>
+        <button id="restartButton" class="restart" type="button">↻ RESTART</button>
+      </div>
+    </section>
+    <p class="hint">Enemies drift down from above. Keep moving, keep firing, and see how long you can defend your sector.</p>
+  </main>
+</body>
+</html>
